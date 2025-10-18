@@ -7,4 +7,4 @@
 * Next step was adding typing the players name which was relatively simple. 
 * I tried updating the game to be open world and while the enemies translated easily the border didn't and would either not move or just move too fast.
 * So i decided to work on something else like the walls in the game and translating that to the mini-map.
-* 
+* It took me a while to realize that if I wanted to do this I needed to create a variable for every mini map wall/item and thus make them a class. Oh boy
